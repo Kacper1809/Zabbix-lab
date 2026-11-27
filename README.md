@@ -23,3 +23,6 @@
 
 ### Dashboard w Kibana
 ![Kibana Dashboard](docs/img/kibana_1.png)
+![Kibana Dashboard](docs/img/kibana_2.png)
+
+
