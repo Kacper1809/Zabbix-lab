@@ -14,4 +14,4 @@
 
 ### Status agenta
 ![Problem Zabbix](docs/img/Problem.png)
-[Problem Zabbix](docs/img/resolved.png)
+![Problem Zabbix](docs/img/resolved.png)
