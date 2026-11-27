@@ -15,3 +15,11 @@
 ### Status agenta
 ![Problem Zabbix](docs/img/Problem.png)
 ![Problem Zabbix](docs/img/resolved.png)
+
+## Dzień 1.1: Elasticsearch i Kibana (analiza logów i dashboard)
+- Uruchomienie stosu Elasticsearch + Kibana w Docker Compose.
+- Analiza logów serwera WWW (`Sample web logs`) oraz filtrowanie incydentów HTTP w KQL.
+- Stworzenie dashboardu w Kibana Lens wizualizującego rozkład kodów odpowiedzi HTTP w czasie.
+
+### Dashboard w Kibana
+![Kibana Dashboard](docs/img/kibana_1.png)
