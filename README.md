@@ -18,7 +18,7 @@
 
 ## Dzień 1.1: Elasticsearch i Kibana (analiza logów i dashboard)
 - Uruchomienie stosu Elasticsearch + Kibana w Docker Compose.
-- Analiza logów serwera WWW (`Sample web logs`) oraz filtrowanie incydentów HTTP w KQL.
+- Analiza logów serwera WWW (Sample web logs) oraz filtrowanie incydentów HTTP w KQL.
 - Stworzenie dashboardu w Kibana Lens wizualizującego rozkład kodów odpowiedzi HTTP w czasie.
 
 ### Dashboard w Kibana
@@ -26,3 +26,10 @@
 ![Kibana Dashboard](docs/img/kibana_2.png)
 
 
+## Dzień 2: Diagnostyka Linux i analiza incydentów w SQL
+- Weryfikacja zasobów systemowych (uptime, free -m, df -h), procesów (ps aux) oraz portów sieciowych (netstat -tuln) na hoście `app-node-01`.
+- Analiza historii zdarzeń, reguł alarmowych i metryk bezpośrednio w bazie PostgreSQL Zabbixa.
+
+### Sql
+![Komendy](docs/img/basic_commands.png)
+![Zapytania sql](docs/img/sql_queries.png)
