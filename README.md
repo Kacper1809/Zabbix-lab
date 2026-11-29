@@ -33,3 +33,10 @@
 ### Sql
 ![Komendy](docs/img/basic_commands.png)
 ![Zapytania sql](docs/img/sql_queries.png)
+
+## Dzień 3: Wizualizacja metryk i zdarzeń w Grafanie
+- Aktywacja wtyczki Zabbix w Grafanie i konfiguracja źródła danych przez API.
+- Utworzenie dedykowanego dashboardu dla hosta app-node-01 (wykresy wydajności oraz historia zdarzeń PROBLEM / RESOLVED).
+
+### Dashboard w Grafanie
+![Grafana Dashboard](docs/img/grafana.png)
